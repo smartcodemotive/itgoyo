@@ -2,6 +2,8 @@ import requests
 import sys
 import re
 
+import utils.transport
+import utils.session
 if __name__ == "__main__":
     assert(len(sys.argv) == 4)
     handle = sys.argv[1]
